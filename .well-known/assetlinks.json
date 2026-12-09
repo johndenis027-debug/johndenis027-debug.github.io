@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.elimuvisual.app",
+    "sha256_cert_fingerprints": ["9B:7B:4A:0A:27:FE:37:89:3B:4A:0C:9B:66:DE:1F:BC:AB:B0:13:D6:5A:BD:DB:8C:B2:EE:0B:C9:C7:11:0F:FB"]
+  }
+}]
